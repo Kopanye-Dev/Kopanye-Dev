@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Kopanye  👋
 
-<!--
-**Kopanye-Dev/Kopanye-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Junior Software Developer based in South Africa with 6 years of experience in enterprise IT environments. I’m transitioning into software development, combining strong system knowledge with hands-on development in Python, Java and JavaScript.
+I enjoy building practical, real-world applications and continuously improving my backend and full-stack development skills.
 
-Here are some ideas to get you started:
+💻 Tech Stack
+Languages
+Python
+Java
+C++
+JavaScript
+HTML
+CSS
+SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools & Technologies
+Git & GitHub
+REST APIs
+SQLite / PostgreSQL
+Jira
